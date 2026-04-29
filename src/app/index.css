@@ -1,0 +1,40 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  font-family: 'Manrope', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f6f4ef;
+  background: #071714;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(224, 185, 96, 0.12), transparent 26%),
+    radial-gradient(circle at 85% 0%, rgba(117, 187, 137, 0.12), transparent 18%),
+    linear-gradient(180deg, #071714 0%, #0a1f1c 100%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
